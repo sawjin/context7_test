@@ -1,0 +1,33 @@
+[2026-05-15T08:20:35.588Z] BEFORE | tool=webfetch | session=ses_1d546edf0ffe7GKJ9EnhgJsi0G | args={"url":"https://www.google.com"}
+[2026-05-15T08:22:32.203Z] BEFORE | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"url":"https://www.google.com"}
+[2026-05-15T08:22:33.572Z] AFTER  | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=https://www.google.com (text/html; charset=UTF-8) | output_length=2509
+[2026-05-15T08:28:36.004Z] BEFORE | tool=glob | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"pattern":"**/*","path":"D:\\code\\github\\context7_test"}
+[2026-05-15T08:28:36.077Z] AFTER  | tool=glob | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title= | output_length=1810
+[2026-05-15T08:28:39.350Z] BEFORE | tool=read | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"filePath":"D:\\code\\github\\context7_test\\README.md"}
+[2026-05-15T08:28:39.361Z] AFTER  | tool=read | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=README.md | output_length=140
+[2026-05-15T08:28:45.762Z] BEFORE | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"url":"https://github.com/upstash/context7"}
+[2026-05-15T08:28:47.930Z] AFTER  | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=https://github.com/upstash/context7 (text/html; charset=utf-8) | output_length=28263
+[2026-05-15T08:30:50.048Z] BEFORE | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"url":"https://context7.com/docs"}
+[2026-05-15T08:30:51.926Z] AFTER  | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=https://context7.com/docs (text/markdown; charset=utf-8) | output_length=1911
+[2026-05-15T08:30:56.755Z] BEFORE | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"url":"https://context7.com/docs/adding-libraries"}
+[2026-05-15T08:30:57.070Z] AFTER  | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=https://context7.com/docs/adding-libraries (text/markdown; charset=utf-8) | output_length=6067
+[2026-05-15T08:31:58.656Z] BEFORE | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"url":"https://context7.com/docs/llms.txt"}
+[2026-05-15T08:31:59.070Z] AFTER  | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=https://context7.com/docs/llms.txt (text/plain; charset=utf-8) | output_length=9610
+[2026-05-15T08:32:06.752Z] BEFORE | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"url":"https://context7.com/docs/api-reference/context/get-documentation-context"}
+[2026-05-15T08:32:07.163Z] AFTER  | tool=webfetch | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=https://context7.com/docs/api-reference/context/get-documentation-context (text/markdown; charset=utf-8) | output_length=18027
+[2026-05-15T08:34:29.062Z] BEFORE | tool=bash | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"command":"New-Item -ItemType Directory -Path \"D:\\code\\github\\context7_test\\src\" -Force","description":"Create src directory"}
+[2026-05-15T08:34:29.364Z] AFTER  | tool=bash | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=Create src directory | output_length=413
+[2026-05-15T08:34:29.795Z] BEFORE | tool=bash | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"command":"New-Item -ItemType Directory -Path \"D:\\code\\github\\context7_test\\docs\" -Force","description":"Create docs directory"}
+[2026-05-15T08:34:30.006Z] AFTER  | tool=bash | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=Create docs directory | output_length=413
+[2026-05-15T08:34:45.487Z] BEFORE | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"filePath":"D:\\code\\github\\context7_test\\src\\core.py","content":"\"\"\"\nContext7 Test - Source Code File\nThis file contains unique identifiers to test if Context7 indexes source code.\n\"\"\"\
+[2026-05-15T08:34:45.494Z] AFTER  | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=src\core.py | output_length=24
+[2026-05-15T08:34:52.126Z] BEFORE | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"filePath":"D:\\code\\github\\context7_test\\src\\processor.js","content":"/**\n * Context7 Test - JavaScript Source File\n * Contains unique identifiers for testing source code indexing.\n */\n\n/**
+[2026-05-15T08:34:52.133Z] AFTER  | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=src\processor.js | output_length=24
+[2026-05-15T08:34:58.259Z] BEFORE | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"filePath":"D:\\code\\github\\context7_test\\docs\\api-guide.md","content":"# API Guide - Context7 Test\n\nThis document contains unique identifiers for testing documentation indexing.\n\n## Unique D
+[2026-05-15T08:34:58.275Z] AFTER  | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=docs\api-guide.md | output_length=24
+[2026-05-15T08:35:01.651Z] BEFORE | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"filePath":"D:\\code\\github\\context7_test\\docs\\quickstart.md","content":"# Quickstart Guide - Context7 Test\n\n## Introduction\n\nWelcome to the Context7 indexing test project.\n\n## Unique Quick
+[2026-05-15T08:35:01.657Z] AFTER  | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=docs\quickstart.md | output_length=24
+[2026-05-15T08:35:04.253Z] BEFORE | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"filePath":"D:\\code\\github\\context7_test\\context7.json","content":"{\n  \"$schema\": \"https://context7.com/schema/context7.json\",\n  \"projectTitle\": \"Context7 Test Project\",\n  \"descriptio
+[2026-05-15T08:35:04.261Z] AFTER  | tool=write | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=context7.json | output_length=24
+[2026-05-15T08:35:19.370Z] BEFORE | tool=edit | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | args={"filePath":"D:\\code\\github\\context7_test\\context7.json","oldString":"\"folders\": [\"docs\"],","newString":"\"folders\": [\"docs\", \"src\"],"}
+[2026-05-15T08:35:19.380Z] AFTER  | tool=edit | session=ses_1d54528cfffeyZpYwQ3ukZMWsF | title=context7.json | output_length=26

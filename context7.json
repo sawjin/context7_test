@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Context7 Test Project",
+  "description": "A test project to verify if Context7 indexes source code files",
+  "folders": ["docs", "src"],
+  "excludeFolders": [],
+  "excludeFiles": [],
+  "rules": [
+    "This is a test project for Context7 indexing verification",
+    "Check if source code unique markers are indexed"
+  ]
+}
