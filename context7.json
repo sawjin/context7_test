@@ -8,5 +8,7 @@
   "rules": [
     "This is a test project for Context7 indexing verification",
     "Check if source code unique markers are indexed"
-  ]
+  ],
+  "url": "https://context7.com/sawjin/context7_test",
+  "public_key": "pk_I3BgQ7OUEt6thfHZH609M"
 }
